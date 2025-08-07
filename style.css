@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(#fceabb, #f8b500);
+  font-family: 'Fredoka One', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  background-image: url('teddy.jpg'); 
+  background-size: cover;
+  background-position: center;
+}
+
+.todo-container {
+  background: #fff6e6;
+  padding: 2rem;
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  border: 4px solid #d8a05e;
+  text-align: center;
+}
+
+.bear-face {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  color: #5c4033;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+input[type="text"] {
+  padding: 0.6rem;
+  border-radius: 10px;
+  border: 2px solid #d8a05e;
+  font-size: 1rem;
+  flex: 1;
+  min-width: 0;
+  width: 60%;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  background-color: #f3956f;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  background-color: #e6845f;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  background: #fcd5b5;
+  padding: 0.75rem;
+  border-radius: 12px;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.1rem;
+  color: #5c4033;
+  border: 2px solid #d8a05e;
+  word-break: break-word;
+}
+
+li input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+li.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete-btn {
+  margin-left: auto;
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: #aa4444;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  transform: scale(1.3);
+}
+
+/* 📱 MOBILE STYLES */
+@media (max-width: 480px) {
+  .todo-container {
+    padding: 1.5rem;
+    border-radius: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .bear-face {
+    font-size: 2.5rem;
+  }
+
+  .input-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  li {
+    font-size: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .delete-btn {
+    font-size: 1.1rem;
+  }
+}
